@@ -16,11 +16,11 @@
   "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/huoxiaoye/claude-code-v2.1.152.git"
+    "url": "https://github.com/Hy1006cd/claude-code-v2.1.152.git"
   },
-  "homepage": "https://github.com/huoxiaoye/claude-code-v2.1.152",
+  "homepage": "https://github.com/Hy1006cd/claude-code-v2.1.152",
   "bugs": {
-    "url": "https://github.com/huoxiaoye/claude-code-v2.1.152/issues"
+    "url": "https://github.com/Hy1006cd/claude-code-v2.1.152/issues"
   },
   "dependencies": {},
   "optionalDependencies": {
