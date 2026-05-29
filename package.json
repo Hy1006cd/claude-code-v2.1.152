@@ -1,0 +1,42 @@
+{
+  "name": "@anthropic-ai/claude-code",
+  "version": "2.1.152",
+  "bin": {
+    "claude": "bin/claude.exe"
+  },
+  "scripts": {
+    "postinstall": "node install.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "author": "Anthropic <support@anthropic.com>",
+  "license": "SEE LICENSE IN README.md",
+  "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huoxiaoye/claude-code-v2.1.152.git"
+  },
+  "homepage": "https://github.com/huoxiaoye/claude-code-v2.1.152",
+  "bugs": {
+    "url": "https://github.com/huoxiaoye/claude-code-v2.1.152/issues"
+  },
+  "dependencies": {},
+  "optionalDependencies": {
+    "@anthropic-ai/claude-code-darwin-arm64": "2.1.152",
+    "@anthropic-ai/claude-code-darwin-x64": "2.1.152",
+    "@anthropic-ai/claude-code-linux-x64": "2.1.152",
+    "@anthropic-ai/claude-code-linux-arm64": "2.1.152",
+    "@anthropic-ai/claude-code-linux-x64-musl": "2.1.152",
+    "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.152",
+    "@anthropic-ai/claude-code-win32-x64": "2.1.152",
+    "@anthropic-ai/claude-code-win32-arm64": "2.1.152"
+  },
+  "files": [
+    "bin/claude.exe",
+    "install.cjs",
+    "cli-wrapper.cjs",
+    "sdk-tools.d.ts"
+  ]
+}
